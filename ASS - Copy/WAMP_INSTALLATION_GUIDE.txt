@@ -1,0 +1,36 @@
+===============================================
+CeylonX - WAMP Server Installation Guide
+===============================================
+
+QUICK START GUIDE FOR WAMP SERVER:
+
+1. INSTALL WAMP SERVER
+   - Download WAMP from: http://www.wampserver.com/
+   - Install with default settings
+   - Start WAMP Server (icon should be green)
+
+2. COPY PROJECT FILES
+   - Copy this entire folder to: C:\wamp64\www\
+   - Rename folder to: ceylonx
+   - Final path: C:\wamp64\www\ceylonx\
+
+3. RUN SETUP
+   - Open browser
+   - Go to: http://localhost/ceylonx/setup.php
+   - Follow the setup instructions
+
+4. ACCESS APPLICATION
+   - Website: http://localhost/ceylonx/index.php
+   - Admin: http://localhost/ceylonx/admin/login.php
+   - Login: admin / admin123
+
+TROUBLESHOOTING:
+- If WAMP icon is red/orange: Restart services
+- If database error: Check MySQL is running
+- If 404 error: Check file paths and Apache service
+
+SUPPORT:
+Email: mohamedzimam69@gmail.com
+WhatsApp: 0776465222
+
+===============================================
